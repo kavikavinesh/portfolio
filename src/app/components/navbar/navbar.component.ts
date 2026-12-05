@@ -2,11 +2,13 @@ import {
   AfterViewInit,
   Component,
   HostListener,
+  inject,
   OnDestroy,
   signal
 } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
+import { ResumePreviewService } from '../../services/resume-preview.service';
 import { NAV_LINKS, PROFILE, DOWNLOADS } from '../../data/portfolio-data';
 
 @Component({
@@ -17,6 +19,7 @@ import { NAV_LINKS, PROFILE, DOWNLOADS } from '../../data/portfolio-data';
   styleUrl: './navbar.component.scss'
 })
 export class NavbarComponent implements AfterViewInit, OnDestroy {
+  readonly resumePreview = inject(ResumePreviewService);
   readonly links = NAV_LINKS;
   readonly profile = PROFILE;
   readonly downloads = DOWNLOADS;

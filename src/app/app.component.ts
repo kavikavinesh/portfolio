@@ -10,6 +10,7 @@ import { SkillsComponent } from './components/skills/skills.component';
 import { CertificationsComponent } from './components/certifications/certifications.component';
 import { AchievementsComponent } from './components/achievements/achievements.component';
 import { ContactComponent } from './components/contact/contact.component';
+import { ResumePreviewComponent } from './components/resume-preview/resume-preview.component';
 import { FooterComponent } from './components/footer/footer.component';
 
 @Component({
@@ -27,7 +28,8 @@ import { FooterComponent } from './components/footer/footer.component';
     CertificationsComponent,
     AchievementsComponent,
     ContactComponent,
-    FooterComponent
+    FooterComponent,
+    ResumePreviewComponent
   ],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'

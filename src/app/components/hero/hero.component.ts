@@ -1,7 +1,8 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { TagModule } from 'primeng/tag';
+import { ResumePreviewService } from '../../services/resume-preview.service';
 import { PROFILE, DOWNLOADS } from '../../data/portfolio-data';
 
 @Component({
@@ -12,6 +13,7 @@ import { PROFILE, DOWNLOADS } from '../../data/portfolio-data';
   styleUrl: './hero.component.scss'
 })
 export class HeroComponent {
+  readonly resumePreview = inject(ResumePreviewService);
   readonly profile = PROFILE;
   readonly downloads = DOWNLOADS;
   readonly heroImage = 'assets/images/hero-portrait.jpg';

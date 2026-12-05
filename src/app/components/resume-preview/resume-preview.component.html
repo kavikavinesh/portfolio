@@ -1,0 +1,24 @@
+<p-dialog
+  header="Resume — Kavinesh Kumar"
+  [visible]="preview.visible()"
+  (visibleChange)="onVisibleChange($event)"
+  [modal]="true"
+  [dismissableMask]="true"
+  [draggable]="false"
+  [resizable]="false"
+  [style]="{ width: 'min(960px, 95vw)', height: '90vh' }"
+  [contentStyle]="{ padding: '0', height: '100%' }"
+  styleClass="resume-dialog"
+>
+  @if (preview.visible()) {
+    <iframe class="resume-frame" [src]="src()" title="Resume preview"></iframe>
+  }
+  <ng-template pTemplate="footer">
+    <a [href]="downloads.resume.href" [download]="downloads.resume.filename">
+      <p-button label="Download" icon="pi pi-download" [rounded]="true" size="small"></p-button>
+    </a>
+    <a [href]="downloads.resume.href" target="_blank" rel="noopener">
+      <p-button label="Open in new tab" icon="pi pi-external-link" [rounded]="true" [outlined]="true" size="small" severity="secondary"></p-button>
+    </a>
+  </ng-template>
+</p-dialog>

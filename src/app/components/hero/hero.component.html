@@ -27,8 +27,9 @@
         <a [href]="'#' + 'contact'">
           <p-button label="Let's talk" icon="pi pi-send" [rounded]="true"></p-button>
         </a>
+        <p-button label="Preview Resume" icon="pi pi-eye" [rounded]="true" severity="secondary" [outlined]="true" (onClick)="resumePreview.open()"></p-button>
         <a [href]="downloads.resume.href" [download]="downloads.resume.filename">
-          <p-button label="Download Resume" icon="pi pi-download" [rounded]="true" severity="secondary" [outlined]="true"></p-button>
+          <p-button label="Download" icon="pi pi-download" [rounded]="true" severity="secondary" [text]="true"></p-button>
         </a>
       </div>
 

@@ -35,7 +35,10 @@
 }
 
 .contact__resume-link {
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
   margin-top: 2rem;
 }
 

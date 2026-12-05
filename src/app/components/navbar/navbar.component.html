@@ -16,18 +16,15 @@
       </a>
     </nav>
 
-    <a
-      class="nav__cta"
-      [href]="downloads.resume.href"
-      [download]="downloads.resume.filename"
-    >
+    <span class="nav__cta">
       <p-button
         label="Resume"
-        icon="pi pi-download"
+        icon="pi pi-eye"
         size="small"
         [rounded]="true"
+        (onClick)="resumePreview.open()"
       ></p-button>
-    </a>
+    </span>
 
     <button class="nav__burger" (click)="toggleMenu()" aria-label="Toggle menu">
       <i class="pi" [ngClass]="menuOpen() ? 'pi-times' : 'pi-bars'"></i>
@@ -46,12 +43,11 @@
     </a>
     <a
       class="nav__mobile-link nav__mobile-link--cta"
-      [href]="downloads.resume.href"
-      [download]="downloads.resume.filename"
-      (click)="closeMenu()"
+      href="javascript:void(0)"
+      (click)="closeMenu(); resumePreview.open()"
     >
-      <i class="pi pi-download"></i>
-      Download Resume
+      <i class="pi pi-eye"></i>
+      Preview Resume
     </a>
   </div>
 </header>

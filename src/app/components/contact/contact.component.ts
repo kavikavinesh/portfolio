@@ -3,6 +3,7 @@ import { CommonModule } from '@angular/common';
 import { ButtonModule } from 'primeng/button';
 import { MessageService } from 'primeng/api';
 import { RevealOnScrollDirective } from '../../directives/reveal-on-scroll.directive';
+import { ResumePreviewService } from '../../services/resume-preview.service';
 import { PROFILE, DOWNLOADS } from '../../data/portfolio-data';
 
 interface ContactChannel {
@@ -21,6 +22,7 @@ interface ContactChannel {
   styleUrl: './contact.component.scss'
 })
 export class ContactComponent {
+  readonly resumePreview = inject(ResumePreviewService);
   readonly profile = PROFILE;
   readonly downloads = DOWNLOADS;
 

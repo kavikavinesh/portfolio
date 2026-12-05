@@ -10,9 +10,12 @@
         good conversation about Generative AI in the enterprise. I usually reply within a day.
       </p>
 
-      <a [href]="downloads.resume.href" [download]="downloads.resume.filename" class="contact__resume-link">
-        <p-button label="Download Resume" icon="pi pi-download" [rounded]="true" [outlined]="true"></p-button>
-      </a>
+      <div class="contact__resume-link">
+        <p-button label="Preview Resume" icon="pi pi-eye" [rounded]="true" [outlined]="true" (onClick)="resumePreview.open()"></p-button>
+        <a [href]="downloads.resume.href" [download]="downloads.resume.filename">
+          <p-button label="Download" icon="pi pi-download" [rounded]="true" [text]="true"></p-button>
+        </a>
+      </div>
     </div>
 
     <div class="contact__channels">
